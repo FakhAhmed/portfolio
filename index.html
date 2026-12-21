@@ -84,7 +84,8 @@
                      <h6>Ingénieur diplômé en Ingénierie des données et de l’intelligence artificielle de <a
                            target="_blank"
                            href="https://polytech.univ-nantes.fr/fr/les-formations/cycle-ingenieur/idia">Polytech
-                           Nantes</a>, 3 ans d'alternance chez <a target="_blank" href="https://www.opmobility.com/fr/">OPmobility</a>
+                           Nantes</a>, 3 ans d'alternance chez <a target="_blank"
+                           href="https://www.opmobility.com/fr/">OPmobility</a>
                      </h6>
                      <p>Ambitieux et passionné par la Data et l'Intelligence Artificielle, je possède une solide
                         expérience en R&D acquise lors de mes 3 ans d'alternance chez OPmobility. En parallèle, j'ai
@@ -169,16 +170,22 @@
                   <div class="icon"><i class="fas fa-microchip"></i></div>
                   <h5>Apprenti Ingénieur IA Embarqué | OPmobility (OP'nSoft) | Oct. 2023 – Sep. 2026</h5>
                   <h6>Levallois-Perret, France · R&amp;D radar 4D pour la conduite autonome</h6>
-                  <p>Portage d'un modèle de détection radar 4D (RaDelft) sur une carte NVIDIA Jetson AGX Orin, en binôme avec un doctorant.</p>
+                  <p>Portage d'un modèle de détection radar 4D (RaDelft) sur une carte NVIDIA Jetson AGX Orin, en binôme
+                     avec un doctorant.</p>
                   <div class="metrics">
                      <div class="metric"><strong>×4,6</strong><span>latence GPU (865 → 188 ms)</span></div>
                      <div class="metric"><strong>÷3</strong><span>mémoire RAM (10,2 → 3,5 Go)</span></div>
                      <div class="metric"><strong>Pd 0,58</strong><span>précision préservée (vs 0,59)</span></div>
                   </div>
                   <ul>
-                     <li>Banc de test <strong>Hardware-in-the-Loop</strong> (streaming TCP de trames radar de 122 Mo) et étude d'ablation : réseaux Sparse, MobileNet-V2, cache FIFO en multiprocessing, distillation, Smart Downsampling.</li>
-                     <li>Compilation <strong>TensorRT FP16</strong> : de 1,16 à 5,3 FPS, température de la carte de 65,5 à 52&nbsp;°C.</li>
-                     <li>Diagnostic du <em>Mixed Precision Fallback</em> rendant l'INT8 plus lent que le FP16, et recommandation d'un pivot vers une architecture nativement creuse, concrétisée par l'approche à attention ci-dessous.</li>
+                     <li>Banc de test <strong>Hardware-in-the-Loop</strong> (streaming TCP de trames radar de 122 Mo) et
+                        étude d'ablation : réseaux Sparse, MobileNet-V2, cache FIFO en multiprocessing, distillation,
+                        Smart Downsampling.</li>
+                     <li>Compilation <strong>TensorRT FP16</strong> : de 1,16 à 5,3 FPS, température de la carte de 65,5
+                        à 52&nbsp;°C.</li>
+                     <li>Diagnostic du <em>Mixed Precision Fallback</em> rendant l'INT8 plus lent que le FP16, et
+                        recommandation d'un pivot vers une architecture nativement creuse, concrétisée par l'approche à
+                        attention ci-dessous.</li>
                   </ul>
                   <p class="tags">Python · PyTorch · TensorRT · ONNX · CUDA · NVIDIA Jetson · Perfetto</p>
                </div>
@@ -198,9 +205,14 @@
                <div class="box wide">
                   <div class="icon"><i class="fas fa-satellite-dish"></i></div>
                   <h5>Tailored Attention Mechanism for Radar Point-Cloud Generation on Embedded GPUs</h5>
-                  <h6>A. Hernandez, A. Pegatoquet, J.-Y. Dauvignac, R. Christy-Krishanth, <strong>A. Fakhfakh</strong> · Soumis à IEEE RadarConf 2027 (Bangalore, mai 2027)</h6>
-                  <p>Au lieu de convoluer tout le cube radar (15,4 millions de cases, dont plus de 99 % de bruit), un tokenizer radar retient environ 30 000 cellules candidates, puis un transformer à attention asymétrique décide lesquelles forment le nuage de points.</p>
-                  <p><strong>Ma contribution :</strong> co-conception et implémentation du modèle, déploiement ONNX → TensorRT FP16 sur Jetson, protocole de mesure de la latence et de l'énergie, rédaction de l'article.</p>
+                  <h6>A. Hernandez, A. Pegatoquet, J.-Y. Dauvignac, R. Christy-Krishanth, <strong>A. Fakhfakh</strong> ·
+                     Soumis à IEEE RadarConf 2027 (Bangalore, mai 2027)</h6>
+                  <p>Au lieu de convoluer tout le cube radar (15,4 millions de cases, dont plus de 99 % de bruit), un
+                     tokenizer radar retient environ 30 000 cellules candidates, puis un transformer à attention
+                     asymétrique décide lesquelles forment le nuage de points.</p>
+                  <p><strong>Ma contribution :</strong> co-conception et implémentation du modèle, déploiement ONNX →
+                     TensorRT FP16 sur Jetson, protocole de mesure de la latence et de l'énergie, rédaction de
+                     l'article.</p>
                   <div class="metrics">
                      <div class="metric"><strong>21 FPS</strong><span>sur Jetson Orin (vs 7,2)</span></div>
                      <div class="metric"><strong>3,6×</strong><span>moins de calculs (109 vs 398 GFLOPs)</span></div>
